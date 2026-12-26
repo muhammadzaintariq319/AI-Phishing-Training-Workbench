@@ -46,6 +46,5 @@ Phishing remains one of the most effective social engineering attack vectors, an
 ├── scenarios.py           # Fictional phishing/authentic scenarios & difficulty configs
 ├── report_generator.py    # End-of-session PDF & Markdown security report builder
 ├── requirements.txt       # Python dependencies
-├── .env.example           # Environment variable template
 ├── .gitignore             # Git ignore rules (.env, venv, cache)
 └── README.md              # Project documentation
